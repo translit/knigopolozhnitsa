@@ -4,7 +4,7 @@ layout: work.njk
 ornament: headpiece-l2
 navigation:
   key: service-menaionnov
-  title: "Мине́ѧ"
+  title: "Мине́ѧ, нове́мбрїй"
   parent: service
 ---
 
@@ -17,7 +17,7 @@ navigation:
 
 <ul class="work-toc">
 {% for part in unsortedParts | sortByNumber %}
-  <li><a href="{{ part.fileSlug }}/">{{ part.data.navigation.title or (part.data.title | safe) }}</a></li>
+  {% include "_partials/toc-item.njk" %}
   {% if tocDividers and part.fileSlug in tocDividers %}
     <li class="toc-divider" aria-hidden="true"></li>
   {% endif %}

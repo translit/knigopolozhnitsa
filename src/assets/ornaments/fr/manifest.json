@@ -1,0 +1,565 @@
+{
+  "roles": {
+    "library-home": {
+      "category": "fr/headpieces",
+      "size": "l0",
+      "candidates": [
+        {
+          "file": "knots-8x4"
+        },
+        {
+          "file": "almonds-8x4",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds-8x4",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds-8x4",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags-8x4",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags-8x4",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags-8x4",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents-8x4",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades-8x4",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades-8x4",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades-8x4",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross-8x4",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave-8x4",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses-8x4",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork-8x4",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork-8x4",
+          "period": "afterfeast"
+        }
+      ]
+    },
+    "headpiece-l1": {
+      "category": "fr/headpieces",
+      "size": "l1",
+      "candidates": [
+        {
+          "file": "knots-8x2"
+        },
+        {
+          "file": "almonds-8x2",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds-8x2",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds-8x2",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags-8x2",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags-8x2",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags-8x2",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents-8x2",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades-8x2",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades-8x2",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades-8x2",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross-8x2",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave-8x2",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses-8x2",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork-8x2",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork-8x2",
+          "period": "afterfeast"
+        }
+      ]
+    },
+    "headpiece-l2": {
+      "category": "fr/headpieces",
+      "size": "l2",
+      "candidates": [
+        {
+          "file": "knots-6x2"
+        },
+        {
+          "file": "almonds-6x2",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds-6x2",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds-6x2",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags-6x2",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags-6x2",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags-6x2",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents-6x2",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades-6x2",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades-6x2",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades-6x2",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross-6x2",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave-6x2",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses-6x2",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork-6x2",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork-6x2",
+          "period": "afterfeast"
+        }
+      ]
+    },
+    "headpiece-l3": {
+      "category": "fr/headpieces",
+      "size": "l3",
+      "candidates": [
+        {
+          "file": "knots-4x2"
+        },
+        {
+          "file": "almonds-4x2",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds-4x2",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds-4x2",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags-4x2",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags-4x2",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags-4x2",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents-4x2",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades-4x2",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades-4x2",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades-4x2",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross-4x2",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave-4x2",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses-4x2",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork-4x2",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork-4x2",
+          "period": "afterfeast"
+        }
+      ]
+    },
+    "headpiece-gospel": {
+      "category": "fr/headpieces",
+      "size": "l1",
+      "candidates": [
+        {
+          "file": "bands-8x4"
+        }
+      ]
+    },
+    "tailpiece-01": {
+      "category": "fr/tailpieces",
+      "size": "medium",
+      "candidates": [
+        {
+          "file": "knots-top"
+        },
+        {
+          "file": "almonds-top",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds-top",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds-top",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags-top",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags-top",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags-top",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents-top",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades-top",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades-top",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades-top",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross-top",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave-top",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses-top",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork-top",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork-top",
+          "period": "afterfeast"
+        }
+      ]
+    },
+    "tailpiece-02": {
+      "category": "fr/tailpieces",
+      "size": "medium",
+      "candidates": [
+        {
+          "file": "knots-bottom"
+        },
+        {
+          "file": "almonds-bottom",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds-bottom",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds-bottom",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags-bottom",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags-bottom",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags-bottom",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents-bottom",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades-bottom",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades-bottom",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades-bottom",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross-bottom",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave-bottom",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses-bottom",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork-bottom",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork-bottom",
+          "period": "afterfeast"
+        }
+      ]
+    },
+    "tailpiece-03": {
+      "category": "fr/tailpieces",
+      "size": "medium",
+      "candidates": [
+        {
+          "file": "knots-mirrored"
+        },
+        {
+          "file": "almonds-mirrored",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds-mirrored",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds-mirrored",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags-mirrored",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags-mirrored",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags-mirrored",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents-mirrored",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades-mirrored",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades-mirrored",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades-mirrored",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross-mirrored",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave-mirrored",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses-mirrored",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork-mirrored",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork-mirrored",
+          "period": "afterfeast"
+        }
+      ]
+    },
+    "divider": {
+      "category": "fr/dividers",
+      "candidates": [
+        {
+          "file": "knots"
+        },
+        {
+          "file": "almonds",
+          "period": "lent-1"
+        },
+        {
+          "file": "almonds",
+          "period": "lent-2"
+        },
+        {
+          "file": "almonds",
+          "period": "lent-3"
+        },
+        {
+          "file": "swags",
+          "period": "lent-4"
+        },
+        {
+          "file": "swags",
+          "period": "lent-5"
+        },
+        {
+          "file": "swags",
+          "period": "lent-6"
+        },
+        {
+          "file": "crescents",
+          "period": "holy-week"
+        },
+        {
+          "file": "arcades",
+          "period": "apostles-fast"
+        },
+        {
+          "file": "arcades",
+          "period": "dormition-fast"
+        },
+        {
+          "file": "arcades",
+          "period": "nativity-fast"
+        },
+        {
+          "file": "pods-cross",
+          "period": "pascha"
+        },
+        {
+          "file": "pods-wave",
+          "period": "bright-week"
+        },
+        {
+          "file": "crosses",
+          "period": "pentecost"
+        },
+        {
+          "file": "strapwork",
+          "period": "great-feast"
+        },
+        {
+          "file": "strapwork",
+          "period": "afterfeast"
+        }
+      ],
+      "size": "d1"
+    }
+  }
+}

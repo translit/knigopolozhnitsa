@@ -21,19 +21,32 @@ class ChapterNavigation {
   }
 
   // On iOS Safari, <details> elements are not automatically opened when a
-  // URL fragment targets a descendant element. Open them explicitly.
+  // URL fragment targets a descendant element. Open them explicitly, and the
+  // target itself when it is a fold. Also on hashchange: a bookmark to another
+  // fold on the same page changes only the hash and does not reload the page.
+  // The folds opened for the previous hash are closed again, other folds kept.
   initHashNavigation() {
+    this.hashOpened = [];
+    this.openHashTarget();
+    window.addEventListener('hashchange', () => this.openHashTarget());
+  }
+
+  openHashTarget() {
     if (!window.location.hash) return;
     const rawId = window.location.hash.slice(1);
     const id = this.resolveAnchor(rawId);
     if (id !== rawId) history.replaceState(null, '', '#' + id);
     const target = document.getElementById(id);
     if (!target) return;
-    let el = target.parentElement;
-    while (el) {
-      if (el.tagName === 'DETAILS') el.open = true;
-      el = el.parentElement;
+    const ancestors = [];
+    for (let el = target; el; el = el.parentElement) {
+      if (el.tagName === 'DETAILS') ancestors.push(el);
     }
+    for (const d of this.hashOpened) {
+      if (!ancestors.includes(d)) d.open = false;
+    }
+    this.hashOpened = ancestors.filter((d) => !d.open);
+    for (const d of ancestors) d.open = true;
     target.scrollIntoView({ block: 'start' });
   }
 
@@ -50,7 +63,7 @@ class ChapterNavigation {
       const target = document.getElementById(id);
       if (!target) return;
       e.preventDefault();
-      let el = target.parentElement;
+      let el = target;
       while (el) {
         if (el.tagName === 'DETAILS') el.open = true;
         el = el.parentElement;

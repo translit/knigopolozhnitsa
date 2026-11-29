@@ -1,0 +1,56 @@
+---
+title: '<span class="display">Мл҃твы ст҃ы́мъ</span>'
+layout: work.njk
+ornament: headpiece-l2
+navigation:
+  key: prayers-saints
+  title: "Мл҃твы ст҃ы́мъ"
+  parent: prayers
+tocMonths:
+  - { id: sep, name: "септе́мврїй" }
+  - { id: oct, name: "окто́брїй" }
+  - { id: nov, name: "нове́мбрїй" }
+  - { id: dec, name: "деке́мврій" }
+  - { id: jan, name: "і҆анꙋа́рій" }
+  - { id: feb, name: "феврꙋа́рїй" }
+  - { id: mar, name: "ма́ртъ" }
+  - { id: apr, name: "апри́лїй" }
+  - { id: may, name: "ма́їй" }
+  - { id: jun, name: "іꙋ́нїй" }
+  - { id: jul, name: "іꙋ́лїй" }
+  - { id: aug, name: "а҆́вгꙋстъ" }
+tocDividers:
+  "28": oct
+  "48": nov
+  "73": dec
+  "95": ""
+  "96": jan
+  "121": feb
+  "138": ""
+  "139": mar
+  "149": apr
+  "164": may
+  "196": ""
+  "197": jun
+  "222": ""
+  "224": jul
+  "251": aug
+---
+
+{% set unsortedParts = [] %}
+{% for part in collections.prayerParts %}
+  {% if part.inputPath.includes('/prayers/saints/') %}
+    {% set unsortedParts = (unsortedParts.push(part), unsortedParts) %}
+  {% endif %}
+{% endfor %}
+
+<nav class="book-toc"><rubric class="inline">Мѣ́сѧцы:</rubric>&#160;{% for month in tocMonths %}<a href="#{{ month.id }}">{{ month.name }}</a>{{ ", " if not loop.last else "." }}{% endfor %}</nav>
+
+<ul class="work-toc" id="sep">
+{% for part in unsortedParts | sortByNumber %}
+  {% include "_partials/toc-item.njk" %}
+  {% if part.fileSlug in tocDividers %}
+    <li class="toc-divider"{% if tocDividers[part.fileSlug] %} id="{{ tocDividers[part.fileSlug] }}"{% endif %} aria-hidden="true"></li>
+  {% endif %}
+{% endfor %}
+</ul>

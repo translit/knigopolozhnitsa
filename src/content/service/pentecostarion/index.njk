@@ -5,15 +5,24 @@ ornament: headpiece-l2
 tocDividers:
   - "1"
   - "6"
-  - "7"
-  - "9"
-  - "11"
-  - "13"
-  - "15"
-  - "17"
-  - "20"
-  - "23"
-  - "24"
+  - "12"
+  - "19"
+  - "26"
+  - "33"
+  - "40"
+  - "47"
+  - "54"
+  - "61"
+  - "62"
+tocSections:
+  "7": "Свѣ́тлаѧ седми́ца"
+  "14": "Седми́ца в҃‐ѧ по па́сцѣ"
+  "21": "Седми́ца г҃‐ѧ по па́сцѣ"
+  "28": "Седми́ца д҃‐ѧ по па́сцѣ"
+  "35": "Седми́ца є҃‐ѧ по па́сцѣ"
+  "42": "Седми́ца ѕ҃‐ѧ по па́сцѣ"
+  "49": "Седми́ца з҃‐ѧ по па́сцѣ"
+  "56": "Седми́ца и҃‐ѧ по па́сцѣ"
 navigation:
   key: service-pentecostarion
   title: "Трїѡ́дь цвѣтна́ѧ"
@@ -29,7 +38,10 @@ navigation:
 
 <ul class="work-toc">
 {% for part in unsortedParts | sortByNumber %}
-  <li><a href="{{ part.fileSlug }}/">{{ part.data.navigation.title or (part.data.title | safe) }}</a></li>
+  {% if tocSections and part.fileSlug in tocSections %}
+    <li class="toc-section">{{ tocSections[part.fileSlug] }}</li>
+  {% endif %}
+  {% include "_partials/toc-item.njk" %}
   {% if tocDividers and part.fileSlug in tocDividers %}
     <li class="toc-divider" aria-hidden="true"></li>
   {% endif %}

@@ -19,7 +19,7 @@ navigation:
 {% for slug in ["festal", "daily", "general"] %}
   {% for part in parts %}
     {% if part.fileSlug == slug %}
-      <li><a href="{{ part.fileSlug }}/">{{ part.data.navigation.title }}</a></li>
+      {% include "_partials/toc-item.njk" %}
     {% endif %}
   {% endfor %}
 {% endfor %}

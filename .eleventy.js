@@ -6,6 +6,9 @@ const { isCanonicalNumeral } = require('./lib/cu_numerals');
 const { getPeriod } = require('./src/assets/js/liturgical-period.js');
 const registerTodayRedirectors = require('./eleventy/today_redirectors');
 const registerServiceButton = require('./eleventy/service_button');
+const registerFrench = require('./eleventy/french');
+const registerOfficeToc = require('./eleventy/office_toc');
+const registerOfficeHeadings = require('./eleventy/office_headings');
 
 const decodeEntities = (html) => html
   .replace(/&nbsp;/g, " ")
@@ -77,7 +80,7 @@ module.exports = function(eleventyConfig) {
 
   // PERFORMANCE OPTIMIZATION: Cache disk reads for shortcodes
   const fileCache = new Map();   cacheResets.push(() => fileCache.clear());
-  let ornamentManifest = null;   cacheResets.push(() => { ornamentManifest = null; });
+  const ornamentManifests = new Map();   cacheResets.push(() => ornamentManifests.clear());
 
   function readCached(absPath) {
     if (fileCache.has(absPath)) return fileCache.get(absPath);
@@ -86,17 +89,19 @@ module.exports = function(eleventyConfig) {
     return content;
   }
 
-  function loadOrnamentManifest() {
-    if (ornamentManifest) return ornamentManifest;
+  // A page can name another manifest, relative to src/assets/ornaments/,
+  // in its `ornamentManifest` data (the French shelf uses fr/manifest.json).
+  function loadOrnamentManifest(file = 'manifest.json') {
+    if (ornamentManifests.has(file)) return ornamentManifests.get(file);
+    let manifest;
     try {
-      ornamentManifest = JSON.parse(
-        readCached(path.join(__dirname, 'src/assets/ornaments/manifest.json'))
-      );
+      manifest = JSON.parse(readCached(path.join(__dirname, 'src/assets/ornaments', file)));
     } catch (e) {
       console.error('ornament manifest not found:', e.message);
-      ornamentManifest = { roles: {} };
+      manifest = { roles: {} };
     }
-    return ornamentManifest;
+    ornamentManifests.set(file, manifest);
+    return manifest;
   }
 
   eleventyConfig.on('eleventy.before', () => cacheResets.forEach(fn => fn()));
@@ -161,7 +166,7 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({"src/assets/fonts": "assets/fonts"});
 
-  eleventyConfig.addWatchTarget("./src/assets/ornaments/manifest.json");
+  eleventyConfig.addWatchTarget("./src/assets/ornaments/**/manifest.json");
 
   // Day anchors in the Typikon, for the homepage's "office of the day" links.
   // Ids name a day, not a place: men-MM-DD (Julian Menologion day), tri-N
@@ -316,7 +321,7 @@ module.exports = function(eleventyConfig) {
   // manifest.json maps logical role names to { category, size?, candidates: [{file, period?, size?}, ...] }.
   // When candidates.length > 1, data-* attrs are emitted for ornament-rotation.js to swap at runtime.
   eleventyConfig.addShortcode("ornament", function(name, size) {
-    const manifest = loadOrnamentManifest();
+    const manifest = loadOrnamentManifest(this.ctx?.ornamentManifest);
 
     let svgRelPath;
     let candidates = null;
@@ -511,6 +516,8 @@ module.exports = function(eleventyConfig) {
     return content;
   });
 
+  registerOfficeHeadings(eleventyConfig); // before foldSections: {fold-office:key} → {fold-h2:label}
+
   // Enhanced transform to handle fold sections with styled summaries - CLEAN VERSION
   eleventyConfig.addTransform("foldSections", function(content, outputPath) {
     if (outputPath && outputPath.endsWith(".html")) {
@@ -597,8 +604,33 @@ module.exports = function(eleventyConfig) {
         `<details id="${uniqueId(hashId(stripTags(summaryInner)))}"${attrs}><summary>${summaryInner}</summary>`
     );
 
+    headingAnchors.set(this.page.url, {
+      ids: new Set([...content.matchAll(/\bid="(h-[0-9a-f]{8}(?:-\d+)?)"/g)].map((m) => m[1])),
+      links: [...content.matchAll(/href="([^"#]*)#(h-[0-9a-f]{8}(?:-\d+)?)"/g)].map((m) => [m[1], m[2]]),
+    });
+
     return content;
   });
+
+  // Hashed ids change whenever a heading's text changes, so links to them
+  // break silently. Warn about every #h-… link whose target id is gone.
+  // Kept per page url across rebuilds, so incremental builds stay complete.
+  const headingAnchors = new Map();
+  eleventyConfig.on('eleventy.after', () => {
+    const broken = [];
+    for (const [url, { links }] of headingAnchors) {
+      for (const [href, id] of links) {
+        const target = href ? new URL(href, 'http://x' + url).pathname : url;
+        const page = headingAnchors.get(target) || headingAnchors.get(target + '/');
+        if (!page?.ids.has(id)) broken.push(`${url} -> ${href}#${id}`);
+      }
+    }
+    for (const b of broken) console.warn(`[headingIds] broken link ${b}`);
+  });
+
+  registerOfficeToc(eleventyConfig);
+
+  registerFrench(eleventyConfig);
 
   // Last transform: injects JSON that earlier transforms must not rewrite.
   registerServiceButton(eleventyConfig);

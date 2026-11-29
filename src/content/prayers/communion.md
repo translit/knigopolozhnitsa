@@ -224,6 +224,16 @@ type: prayer
 
 {/fold}
 
+<rubric>И҆лѝ:</rubric>
+
+{fold-rubric: Канѡ́нъ ст҃а́гѡ сѷмеѡ́на но́вагѡ бг҃осло́ва, гла́съ в҃.}
+
+{% transcludeSection "canons/communionsymeon.md", "odes-1-4" %}
+
+{% transcludeSection "canons/communionsymeon.md", "odes-5-9" %}
+
+{/fold}
+
 <incipit><red>Д</red>осто́йно є҆́сть:</incipit> <incipit><red>Трист҃о́е.</red></incipit> <rubric class="inline">И҆ по</rubric> <incipit><red>Ѻ҆́</red>ч҃е на́шъ:</incipit>
 
 <rubric>Тропа́рь пра́здника. А҆́ще недѣ́лѧ, <a href="/service/horologionadd/1/" target="_blank">тропа́рь воскрⷭ҇ный</a> по гла́сꙋ.</rubric>

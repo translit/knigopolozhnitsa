@@ -1,0 +1,4 @@
+{#- One entry of a generated table of contents: the link, and the page's tocNote under it.
+    Expects `part`; a `tocLabel` set by the caller, or the page's `tocTitle`,
+    replaces the default link text. -#}
+<li><a href="{{ part.fileSlug }}/">{{ tocLabel or part.data.tocTitle or part.data.navigation.title or (part.data.title | safe) }}</a>{% if part.data.tocNote %}<br><rubric class="inline">{{ part.data.tocNote | safe }}</rubric>{% endif %}</li>

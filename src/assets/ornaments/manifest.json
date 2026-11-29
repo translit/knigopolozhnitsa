@@ -59,6 +59,9 @@
         { "file": "64-04", "period": "lent-6" },
         { "file": "65-08", "period": "holy-week" },
         { "file": "56-04", "period": "pentecost" },
+        { "file": "mp-03", "period": "apostles-fast" },
+        { "file": "mp-03", "period": "dormition-fast" },
+        { "file": "mp-03", "period": "nativity-fast" },
         { "file": "67-03", "period": "great-feast" },
         { "file": "67-03", "period": "afterfeast" }
       ]
@@ -67,7 +70,7 @@
       "category": "headpieces",
       "size": "l3",
       "candidates": [
-        { "file": "mp-08" },
+        { "file": "mp-09" },
         { "file": "65-07", "period": "pascha" },
         { "file": "54-13", "period": "bright-week" },
         { "file": "mp-04", "period": "lent-1" },
@@ -77,6 +80,10 @@
         { "file": "mp-06", "period": "lent-5" },
         { "file": "mp-06", "period": "lent-6" },
         { "file": "65-06", "period": "holy-week" },
+        { "file": "65-07", "period": "pentecost" },
+        { "file": "mp-08", "period": "apostles-fast" },
+        { "file": "mp-08", "period": "dormition-fast" },
+        { "file": "mp-08", "period": "nativity-fast" },
         { "file": "65-07", "period": "great-feast" },
         { "file": "65-07", "period": "afterfeast" }
       ]
@@ -136,8 +143,7 @@
       { "file": "67-01" },
       { "file": "50-02" },
       { "file": "64-02" },
-      { "file": "88-04" },
-      { "file": "mp-03" }
+      { "file": "88-04" }
     ]
   }
 }

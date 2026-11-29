@@ -94,7 +94,7 @@
   --text-color: #1a1a1a;
   --red-color: #cc0502;
   --red-hover-color: #990401;
-  --border-color: #e0e0e0;
+  --border-color: #c4c4c4;
   --link-color: #0066cc;
   --link-hover-color: #004499;
 
@@ -167,7 +167,7 @@
   :root {
     --bg-color: #000000;
     --text-color: #e8e8e8;
-    --border-color: #333333;
+    --border-color: #555555;
     --link-color: #66b3ff;
     --link-hover-color: #99ccff;
     --red-hover-color: #ff4444;
@@ -341,6 +341,50 @@ article.liturgical-text h2,
   color: var(--link-color);
 }
 
+/* Office mini-toc (eleventy/office_toc.js, office-toc.js): panel above the
+   floating ≡ button (.float-button look); office titles red, rows blue */
+.office-toc-panel {
+  width: min(24rem, calc(100vw - 2 * var(--spacing-small)));
+  max-height: calc(100vh - 6rem - env(safe-area-inset-bottom));
+  max-height: calc(100dvh - 6rem - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  background: var(--bg-color);
+}
+
+.office-toc-panel[hidden] {
+  display: none;
+}
+
+.office-toc-office {
+  padding: 0.5rem 0.75rem;
+}
+
+.office-toc-office + .office-toc-office {
+  border-top: 1px solid var(--border-color);
+}
+
+.office-toc-title {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--text-size-small);
+  line-height: var(--line-height-tight);
+  color: var(--red-color);
+  text-decoration: none;
+}
+
+/* Office in view. Not bold: the Slavonic font has no bold cut. */
+.office-toc-office.current {
+  box-shadow: inset 3px 0 0 var(--red-color);
+}
+
+.office-toc-row {
+  margin: 0.25rem 0 0;
+}
+
 /* ==========================================================================
    PARAGRAPH STYLES
    ========================================================================== */
@@ -486,7 +530,7 @@ rubric.inline.vn {
 /* In Bible chapter openings, the v1 verse-number rubric is visually replaced by the versal drop-cap.
    Scoped via :has so apostle/gospel readings (which use rubric.inline.vn without versals) are unaffected. */
 p:has(> versal) > rubric.inline.vn:first-of-type {
-  display: none;
+  font-size: 0; /* not display:none: a hidden element cannot be a #hash scroll target */
 }
 
 /* dl = dominical letters (вруцелéто) in monthly calendar entries */
@@ -746,6 +790,22 @@ a[href^="#ref"] {
   font-variant-emoji: text;
 }
 
+/* Hidden link on the homepage headpiece (eleventy/french.js): looks unchanged. */
+a.ornament,
+a.ornament:hover {
+  display: block;
+  color: var(--red-color);
+  border: none;
+  transition: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Repeated on the SVG paths, in case iOS reads the tap colour from the tapped element. */
+a.ornament * {
+  -webkit-tap-highlight-color: transparent;
+}
+
 .toc-divider {
   text-align: center;
   margin: var(--spacing-small) 0;
@@ -936,38 +996,52 @@ rubric a,
   align-items: center;
 }
 
-.nav-button {
+/* Round icon buttons: chapter arrows (.nav-button) and the floating corner
+   buttons (.float-button-glyph: Typikon book, office ≡). One circle, one icon
+   size; each keeps only its background below. */
+.nav-button,
+.float-button-glyph {
   display: flex;
   align-items: center;
   justify-content: center;
-  /* Same circle as .service-button-glyph. */
-  border: 1px solid var(--border-color);
-  border-radius: 50%;
-  text-decoration: none;
-  color: var(--red-color);
-  background-color: var(--bg-color);
-  transition: all 0.2s ease;
-  font-family: var(--font-ui);
-  font-size: 1rem;
-  cursor: pointer;
   width: 3rem;
   height: 3rem;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  color: var(--red-color);
+  text-decoration: none;
+  cursor: pointer;
+  /* Instant colour change; the global a rule would fade links only. */
+  transition: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.nav-button svg {
-  width: 1.5rem;
-  height: 1.5rem;
+/* Icons: Tabler Icons (MIT, tabler.io), as published, 24 grid. Line weight
+   here, not in the SVGs: 2 beside the Slavonic, 1.5 on the French shelf (fr.css). */
+.nav-button svg,
+.float-button-glyph svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  stroke-width: 2;
 }
 
-.nav-button:hover:not(.nav-disabled) {
+.nav-button:hover:not(.nav-disabled),
+.float-button-glyph:hover {
   color: var(--red-hover-color);
   /* Keep the plain border: the global a:hover would tint the bottom edge blue. */
   border-color: var(--border-color);
 }
 
-.nav-button:focus:not(.nav-disabled) {
+.nav-button:focus-visible,
+.float-button-glyph:focus-visible {
   outline: 2px solid var(--link-color);
   outline-offset: 2px;
+}
+
+.nav-button {
+  background-color: var(--bg-color);
 }
 
 .nav-button.nav-disabled {
@@ -1122,8 +1196,9 @@ details:not([open]) .fold-end-marker {
   display: none;
 }
 
-/* Typikon -> service book button (service-button.js) */
-.service-button {
+/* Floating corner button: Typikon -> service book (service-button.js) and the
+   office mini-toc ≡ (office-toc.js). Circle shared with .nav-button above. */
+.float-button {
   position: fixed;
   right: calc(var(--spacing-small) + env(safe-area-inset-right));
   bottom: calc(var(--spacing-small) + env(safe-area-inset-bottom));
@@ -1134,39 +1209,22 @@ details:not([open]) .fold-end-marker {
   gap: 0.5rem;
 }
 
-.service-button[hidden],
-.service-button-list[hidden] {
+.float-button[hidden],
+.float-button-list[hidden] {
   display: none;
 }
 
-.service-button-glyph {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 3rem;
-  height: 3rem;
-  border: 1px solid var(--border-color);
-  border-radius: 50%;
-  background: var(--bg-color);
-  color: var(--red-color);
-  text-decoration: none;
-  cursor: pointer;
-  user-select: none;
-  -webkit-tap-highlight-color: transparent;
+.float-button-glyph {
+  /* Text shows through the button */
+  background: color-mix(in srgb, var(--bg-color) 70%, transparent);
 }
 
-.service-button-glyph svg {
-  width: 1.5rem;
-  height: 1.5rem;
+button.float-button-glyph {
+  padding: 0;
+  font: inherit;
 }
 
-.service-button-glyph:hover {
-  color: var(--red-hover-color);
-  /* Override the global a:hover underline, which would tint the bottom arc. */
-  border-color: var(--border-color);
-}
-
-.service-button-list {
+.float-button-list {
   display: flex;
   flex-direction: column;
   max-width: min(24rem, calc(100vw - 2 * var(--spacing-small)));
@@ -1175,21 +1233,21 @@ details:not([open]) .fold-end-marker {
   background: var(--bg-color);
 }
 
-.service-button-list a {
+.float-button-list a {
   padding: 0.5rem 0.75rem;
-  font-family: var(--font-triodion);
+  font-family: var(--font-body);
   font-size: var(--text-size-xsmall);
   line-height: var(--line-height-tight);
   color: var(--red-color);
   text-decoration: none;
 }
 
-.service-button-list a:hover {
+.float-button-list a:hover {
   color: var(--red-hover-color);
   border-bottom-color: transparent;
 }
 
-.service-button-list a + a {
+.float-button-list a + a {
   border-top: 1px solid var(--border-color);
 }
 

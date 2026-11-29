@@ -1,6 +1,6 @@
 {%- set _nm = {navigation: navigation, standalone: standalone, noSwipe: noSwipe, type: type} | navMode -%}
 <!DOCTYPE html>
-<html lang="cu" translate="no">
+<html lang="{{ lang or 'cu' }}" translate="no">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +8,7 @@
     <meta name="robots" content="noindex, nofollow">
     <title>{{ (navigation.title or title) | striptags }}</title>
     <link rel="stylesheet" href="/assets/css/style.css">
+    {%- if lang == 'fr' %}<link rel="stylesheet" href="/assets/css/fr.css">{% endif %}
     <meta name="color-scheme" content="light dark">
     <!-- Ornament period flag: hides rotating ornaments before first paint on special days -->
     <script src="/assets/js/liturgical-period.js"></script>
@@ -38,7 +39,7 @@
 <body class="{{ bodyClass }}">
     <main>
         <!-- Breadcrumbs -->
-        {% if navigation.key and navigation.key != "library" %}
+        {% if navigation.key and navigation.parent %}
         <nav class="breadcrumb" aria-label="Breadcrumb">
             {{ breadcrumb(collections, navigation.key) }}
         </nav>
@@ -63,23 +64,24 @@
             <nav class="nav-breadcrumb" aria-label="Navigation Breadcrumb">
                 {{ breadcrumb(collections, navigation.key) }}
             </nav>
+            {# Icons: Tabler chevron-left / chevron-right (MIT, tabler.io); line weight in style.css. #}
             <div class="nav-grid">
                 {% if chapterNav.previous %}
                 <a href="{{ chapterNav.previous.url }}" class="nav-button nav-prev" rel="prev" aria-label="Go to previous chapter">
-                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 6 11 16l10 10"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6l6 6"/></svg>
                 </a>
                 {% else %}
                 <div class="nav-button nav-disabled" aria-hidden="true">
-                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 6 11 16l10 10"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6l6 6"/></svg>
                 </div>
                 {% endif %}
                 {% if chapterNav.next %}
                 <a href="{{ chapterNav.next.url }}" class="nav-button nav-next" rel="next" aria-label="Go to next chapter">
-                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 6l10 10-10 10"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6l-6 6"/></svg>
                 </a>
                 {% else %}
                 <div class="nav-button nav-disabled" aria-hidden="true">
-                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 6l10 10-10 10"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6l-6 6"/></svg>
                 </div>
                 {% endif %}
             </div>

@@ -48,7 +48,7 @@ source: Канонник МП 2012 г.
 
 {/fold}
 
-{fold-h2:Та́же:}
+{fold-rubric:Та́же:}
 
 {% transcludeSection "service/horologion/2.md", "veruyu" %}
 

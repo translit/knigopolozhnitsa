@@ -47,12 +47,12 @@ navigation:
 <ul class="work-toc">
 {% for glas in glasFolds %}
   <details>
-    <summary><span class="triangle">▶</span><span class="summary-toc">{{ glas.label }}</span></summary>
+    <summary id="glas-{{ loop.index }}"><span class="triangle">▶</span><span class="summary-toc">{{ glas.label }}</span></summary>
     <ul>
     {% for part in sortedParts %}
       {% set num = part.fileSlug | int %}
       {% if num >= glas.start and num <= glas.end %}
-      <li><a href="{{ part.fileSlug }}/">{{ part.data.navigation.title or (part.data.title | safe) }}</a></li>
+      {% include "_partials/toc-item.njk" %}
       {% endif %}
     {% endfor %}
     </ul>
@@ -62,7 +62,7 @@ navigation:
 {% for part in sortedParts %}
   {% set num = part.fileSlug | int %}
   {% if num > (tocDividers[0] | int) %}
-  <li><a href="{{ part.fileSlug }}/">{{ part.data.navigation.title or (part.data.title | safe) }}</a></li>
+  {% include "_partials/toc-item.njk" %}
   {% endif %}
 {% endfor %}
 </ul>

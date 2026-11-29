@@ -239,9 +239,16 @@
    * where the display string is: prefix + numeral + name  (or just name for fixed-name periods)
    */
   function calculateLiturgicalWeek(date) {
+    return getWeekInfo(calculateWeekNday(date), date.getDay() === 0);
+  }
+
+  /**
+   * Days since the Pascha that governs the week shown for date: the next
+   * Pascha inside the Triodion (nday -70 to -1), else the last one.
+   */
+  function calculateWeekNday(date) {
     const julianDate = gregorianToJulian(date);
     const year = julianDate.getFullYear();
-    const isSunday = date.getDay() === 0;
 
     const prevPascha = calculatePascha(year - 1);
     const thisPascha = calculatePascha(year);
@@ -267,7 +274,7 @@
       nday = dayDiff(julianDate, prevPascha);
     }
 
-    return getWeekInfo(nday, isSunday);
+    return nday;
   }
 
   /**
@@ -529,11 +536,16 @@
     const tone     = calculateTone(today);
     const glasStr  = tone !== null ? toneToSlavonic(tone) : '';
 
-    let suffix = '';
-    if (glasStr) suffix += '. ' + glasStr;
-    if (weekStr || glasStr) suffix += '.';
+    setLinkedText(container, weekStr, weekStr ? typikonUrls(today).movable : null, glasStr ? '. ' : '');
 
-    setLinkedText(container, weekStr, weekStr ? typikonUrls(today).movable : null, suffix);
+    // Glas links to its fold on the Octoechos index; navigation.js opens it.
+    if (glasStr) {
+      const a = document.createElement('a');
+      a.href = '/service/octoechos/#glas-' + tone;
+      a.textContent = glasStr;
+      container.appendChild(a);
+    }
+    if (weekStr || glasStr) container.appendChild(document.createTextNode('.'));
   }
 
   /**
@@ -650,7 +662,9 @@
 
     const aRow = weeks[0] !== null ? lectData.movable[weeks[0] + ':' + dow] : null;
     const gRow = weeks[1] !== null ? lectData.movable[weeks[1] + ':' + dow] : null;
-    const entry = {};
+    // w: the weeks whose readings are read ([apostle, gospel]), for callers
+    // that key readings by day (the French homepage, fr-date.js).
+    const entry = { w: weeks };
     if (aRow && aRow.a) entry.a = aRow.a;
     if (gRow && gRow.g) entry.g = gRow.g;
     return (entry.a || entry.g) ? entry : null;
@@ -751,6 +765,10 @@
     };
   }
   window.kpToday = {
+    // Calendar arithmetic for the French homepage date (fr-date.js).
+    gregorianToJulian: gregorianToJulian,
+    calculateWeekNday: calculateWeekNday,
+    calculateTone: calculateTone,
     getTodayReadingUrls: getTodayReadingUrls,
     // Exposed so the reading order can be checked for arbitrary dates.
     resolveMovableReadings: resolveMovableReadings,

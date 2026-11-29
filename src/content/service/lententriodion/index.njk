@@ -4,14 +4,22 @@ layout: work.njk
 ornament: headpiece-l2
 tocDividers:
   - "3"
-  - "6"
-  - "13"
-  - "16"
-  - "19"
-  - "22"
-  - "25"
-  - "28"
-  - "35"
+  - "10"
+  - "17"
+  - "24"
+  - "31"
+  - "38"
+  - "45"
+  - "52"
+  - "59"
+tocSections:
+  "5": "Седми́ца сыропꙋ́стнаѧ"
+  "12": "Пе́рваѧ седми́ца"
+  "19": "Втора́ѧ седми́ца"
+  "26": "Тре́тїѧ седми́ца"
+  "33": "Четве́ртаѧ седми́ца"
+  "40": "Пѧ́таѧ седми́ца"
+  "47": "Седми́ца ва́їй"
 navigation:
   key: service-lententriodion
   title: "Трїѡ́дь по́стнаѧ"
@@ -27,7 +35,10 @@ navigation:
 
 <ul class="work-toc">
 {% for part in unsortedParts | sortByNumber %}
-  <li><a href="{{ part.fileSlug }}/">{{ part.data.navigation.title or (part.data.title | safe) }}</a></li>
+  {% if tocSections and part.fileSlug in tocSections %}
+    <li class="toc-section">{{ tocSections[part.fileSlug] }}</li>
+  {% endif %}
+  {% include "_partials/toc-item.njk" %}
   {% if tocDividers and part.fileSlug in tocDividers %}
     <li class="toc-divider" aria-hidden="true"></li>
   {% endif %}

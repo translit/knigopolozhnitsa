@@ -6,18 +6,31 @@ navigation:
   key: service-menaionfest
   title: "Мине́ѧ пра́здничнаѧ"
   parent: service
+tocMonths:
+  - { id: sep, name: "септе́мврїй" }
+  - { id: oct, name: "окто́брїй" }
+  - { id: nov, name: "нове́мбрїй" }
+  - { id: dec, name: "деке́мврій" }
+  - { id: jan, name: "і҆анꙋа́рій" }
+  - { id: feb, name: "феврꙋа́рїй" }
+  - { id: mar, name: "ма́ртъ" }
+  - { id: apr, name: "апри́лїй" }
+  - { id: may, name: "ма́їй" }
+  - { id: jun, name: "іꙋ́нїй" }
+  - { id: jul, name: "іꙋ́лїй" }
+  - { id: aug, name: "а҆́вгꙋстъ" }
 tocDividers:
-  - "5"
-  - "9"
-  - "11"
-  - "18"
-  - "23"
-  - "24"
-  - "25"
-  - "26"
-  - "29"
-  - "31"
-  - "35"
+  "5": oct
+  "9": nov
+  "11": dec
+  "18": jan
+  "23": feb
+  "24": mar
+  "25": apr
+  "26": may
+  "29": jun
+  "31": jul
+  "35": aug
 ---
 
 {% set unsortedParts = [] %}
@@ -27,11 +40,13 @@ tocDividers:
   {% endif %}
 {% endfor %}
 
-<ul class="work-toc">
+<nav class="book-toc"><rubric class="inline">Мѣ́сѧцы:</rubric>&#160;{% for month in tocMonths %}<a href="#{{ month.id }}">{{ month.name }}</a>{{ ", " if not loop.last else "." }}{% endfor %}</nav>
+
+<ul class="work-toc" id="sep">
 {% for part in unsortedParts | sortByNumber %}
-  <li><a href="{{ part.fileSlug }}/">{{ part.data.navigation.title or (part.data.title | safe) }}</a></li>
-  {% if tocDividers and part.fileSlug in tocDividers %}
-    <li class="toc-divider" aria-hidden="true"></li>
+  {% include "_partials/toc-item.njk" %}
+  {% if part.fileSlug in tocDividers %}
+    <li class="toc-divider"{% if tocDividers[part.fileSlug] %} id="{{ tocDividers[part.fileSlug] }}"{% endif %} aria-hidden="true"></li>
   {% endif %}
 {% endfor %}
 </ul>

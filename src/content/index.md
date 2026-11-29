@@ -4,7 +4,7 @@ layout: home.njk
 showJulianDate: true
 navigation:
   key: library
-  title: "КП"
+  title: "Нача́ло"
   order: 0
 ---
 

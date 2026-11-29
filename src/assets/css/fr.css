@@ -1,0 +1,210 @@
+/* French shelf (/fr/). Linked only on pages with lang: fr; style.css is shared. */
+
+/* EB Garamond (OFL), github.com/octaviopardo/EBGaramond12, fonts/webfonts.
+   Lacks U+202F; french.js writes U+2009 + U+2060 instead. */
+@font-face {
+  font-family: 'EB Garamond';
+  src: url('/assets/fonts/EBGaramond-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Same sizes as the Slavonic text: EB Garamond o (414 high, 495 wide per 1000)
+   reads like Triodion о (442, 442). Monomakh, tried and rejected as too heavy,
+   is in archive/fonts/. */
+html[lang="fr"] {
+  --font-fr: 'EB Garamond', 'Iowan Old Style', 'Palatino', Georgia, serif;
+
+  --font-body:    var(--font-fr);
+  --font-display: var(--font-fr);
+  --font-versal:  var(--font-fr);
+  --font-ui:      var(--font-fr);     /* fold triangles ▶ ▲ from the font too */
+
+  /* Old-book look: dlig ct st fj Th ligatures, onum old-style figures,
+     swsh long-tailed Q. Left off: hist (long s), ss01 (petite caps). */
+  font-feature-settings: "dlig", "onum", "swsh";
+}
+
+/* Garamont fleuron ornaments (scripts/build_fr_ornaments.js): one tile is 2.75rem
+   at every headpiece level, the levels differ by tile count (8, 6, 4 tiles). */
+html[lang="fr"] {
+  --ornament-size-l0: 22rem;
+  --ornament-size-l1: 22rem;
+  --ornament-size-l2: 16.5rem;
+  --ornament-size-l3: 11rem;
+  --ornament-size-d1: 16.5rem;
+}
+
+/* The tailpiece (medium) scales with --text-size-large, which the touch bump
+   raises to 3.8rem: it would nearly match the 11rem l3 headpiece. Keep the
+   desktop 8rem there. */
+@media (max-width: 1366px) and (pointer: coarse) {
+  html[lang="fr"] {
+    --ornament-size-medium: 8rem;
+  }
+}
+
+/* iOS draws text thinner than macOS, which thickens it slightly: touch
+   screens take the Medium cut to match the Mac Regular. Same source. */
+@font-face {
+  font-family: 'EB Garamond Medium';
+  src: url('/assets/fonts/EBGaramond-Medium.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+@media (max-width: 1366px) and (pointer: coarse) {
+  html[lang="fr"] {
+    --font-fr: 'EB Garamond Medium', 'EB Garamond', 'Iowan Old Style', 'Palatino', Georgia, serif;
+  }
+}
+
+/* Hedera from EB Garamond in place of the Slavonic ※: ❦ ends the homepage
+   (src/fr/index.md) and divides tables of contents. */
+html[lang="fr"] .toc-divider::before { content: "❦"; }
+
+/* Full doxology in the Psalter, centred as in the print. */
+p.centered { text-align: center; }
+
+/* Long headings (psalm superscriptions) wrap into even lines, so the number
+   at the end never stands alone. */
+html[lang="fr"] main h2 { text-wrap: balance; }
+
+/* Titles: spaced roman capitals, as on French liturgical title pages.
+   main h1 outranks the shared .work > main > h1 .display rule.
+   Text size, as French books set them: capitals over a small-caps subtitle
+   (both inherit the h1's text size), the headpiece above gives the weight.
+   The title line holds only the head noun (Office, Prières, Canon). */
+html[lang="fr"] main h1 .display {
+  font-size: inherit;
+  text-wrap: balance;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-right: -0.08em;           /* re-centre: spacing trails the last letter */
+  font-feature-settings: "lnum";   /* lining figures sit with capitals */
+}
+
+/* Subtitle under the title name, as the print sets it: "PARACLISIS" over
+   "à la très sainte Mère de Dieu" in small spaced capitals. It holds whatever
+   follows the name (a dedication, a qualifier, an author); a long title set
+   whole in the display size runs to three lines. The font's own small
+   capitals (smcp, c2sc), not shrunken capitals: same stroke weight as the text. */
+html[lang="fr"] main h1 .subtitle {
+  display: block;
+  text-wrap: balance;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.04em;          /* light: the small caps are already spaced */
+  margin-right: -0.04em;
+  font-feature-settings: "lnum";
+}
+
+/* Ordinals (2e, 1er): french.js wraps the letters, the font's superior
+   letters raise them. No <sup>: its smaller size and shift would stack. */
+html[lang="fr"] .ordinal { font-variant-position: super; }
+/* In a capitals title the ordinal stays lowercase (1er SEPTEMBRE): the font's
+   superior letters are lowercase only, capitals would be synthesized. */
+html[lang="fr"] main h1 .display .ordinal { text-transform: none; }
+
+/* Drop caps: EB Garamond Initials (Georg Duffner, OFL), woodcut initials from
+   a 16th-century French Bible. github.com/georgd/EB-Garamond-Initials, nightly
+   2023-04-14, .otf converted to woff2. Two layers: F1 the ornament (red),
+   F2 the letter (text colour). french.js sets data-initial (A-Z, accents
+   dropped) and hides the real letter in the inner span. */
+@font-face {
+  font-family: 'EB Garamond Initials F1';
+  src: url('/assets/fonts/EBGaramond-InitialsF1.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'EB Garamond Initials F2';
+  src: url('/assets/fonts/EBGaramond-InitialsF2.woff2') format('woff2');
+}
+
+/* The paragraph's line height and font size, as lengths, for the drop cap.
+   Registered so they compute on the <p> (line height is 1.6 on desktop, 1.5
+   on phones) and reach the versal as pixels. */
+@property --fr-line { syntax: '<length>'; inherits: true; initial-value: 0px; }
+@property --fr-body { syntax: '<length>'; inherits: true; initial-value: 0px; }
+html[lang="fr"] p {
+  --fr-line: 1lh;
+  --fr-body: 1em;
+}
+
+/* Each woodcut is a 1em square standing on the baseline, no side bearings;
+   its font has ascent 1, descent 0.015 (measured). Top at the first line's
+   capitals, foot on the third baseline:
+     size = 2 lines + cap height (0.653)
+     first cap top = line/2 + (ascent 1.0075 - descent 0.2975)/2 - 0.653
+                   = line/2 - 0.298 body em
+     margin-top = first cap top + 0.0075em (half-leading of the woodcut font)
+   The element itself takes the woodcut font, so the Garamond line box does
+   not make the float taller than the block. */
+html[lang="fr"] versal[data-initial] {
+  position: relative;
+  font-family: 'EB Garamond Initials F1', var(--font-fr);
+  font-feature-settings: normal;
+  font-size: calc(2 * var(--fr-line) + 0.653 * var(--fr-body));
+  line-height: 1;
+  margin-left: 0;
+  margin-top: calc(var(--fr-line) / 2 - 0.298 * var(--fr-body) + 0.0075em);
+}
+html[lang="fr"] versal[data-initial] > span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+}
+/* "/ ''": the drawn letter is not read aloud; the hidden span is. */
+html[lang="fr"] versal[data-initial]::before,
+html[lang="fr"] versal[data-initial]::after {
+  content: attr(data-initial);
+  content: attr(data-initial) / "";
+}
+html[lang="fr"] versal[data-initial]::after {
+  font-family: 'EB Garamond Initials F2', var(--font-fr);
+  color: var(--text-color);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* Footnotes, as French books set them: the call is a superior figure set
+   tight after the word, and the note opens with the same superior figure.
+   The font's own superiors (sups), not a shrunken figure: same stroke weight. */
+html[lang="fr"] a[href^="#fn"],
+html[lang="fr"] .footnotes a[href^="#ref"] {
+  font-size: inherit;
+  font-feature-settings: "sups";
+}
+
+/* Apôtre month days with no reading of their own: a day-fold title without
+   the fold. Hidden triangle keeps the text in line with the fold titles. */
+rubric.day::before {
+  content: "▶";
+  visibility: hidden;
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-size: 0.8em;
+  margin-right: 0.5em;
+}
+rubric.day > rubric.dt {
+  color: var(--text-color);
+}
+
+/* Homepage date (fr-date.js): day and tone, each calendar on its own line,
+   then the readings; styled as the Slavonic #julian-date lines. */
+.fr-date {
+  text-align: center;
+  font-size: var(--text-size-small);
+  margin: 0;
+  color: var(--red-color);
+}
+#fr-day { margin-top: var(--spacing-base); }
+/* The space below closes the block after the readings line; an empty line
+   (no readings) collapses its margins, so the space stays. */
+#fr-readings { margin-bottom: var(--spacing-base); }
+.fr-date a { color: inherit; }
+.fr-date a:hover { color: var(--red-hover-color); border-bottom-color: var(--red-hover-color); }
+.fr-date abbr { text-decoration: none; }
+
+/* Round icon buttons: thinner line beside Garamond (2 beside the Slavonic, style.css). */
+html[lang="fr"] .nav-button svg,
+html[lang="fr"] .float-button-glyph svg { stroke-width: 1.5; }
