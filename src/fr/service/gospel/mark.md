@@ -1,0 +1,119 @@
+---
+title: '<span class="display">Évangile</span><span class="subtitle">selon saint Marc</span>'
+layout: leaf.njk
+standalone: true
+ornament: headpiece-l3
+navigation:
+  key: "fr-service-gospel-mark"
+  parent: "fr-service-gospel"
+  title: "Évangile selon saint Marc"
+  order: 6
+type: service
+source:
+  translator: "Denis Guillaume"
+  book: "Saint Évangile conforme à celui qui est lu dans les églises, pp. 111–116"
+  edition: "Diaconie apostolique, Rome, 1980"
+  url: ""
+  retrieved: "2026-11-08"
+  note: "As printed. Scan without a text layer (raw/fr/gospel/evangeliaire-guillaume.pdf), read by two OCRs (Apple Vision, Tesseract) merged word by word; disagreements checked on crops of the scan. oe set as œ, accents restored on capitals. Mk 8, 35: a reader corrected «sa vie» to «son âme» by hand in the scan; the print text «sa vie» is kept."
+---
+
+{fold-h2:Samedi de la 1e semaine de Carême}
+
+<a class="chapter-anchor" id="s1-samedi"></a><a class="chapter-anchor" id="s1-samedi-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (2, 23–3, 5), péricope 10</rubric>
+
+<versal>E</versal>n ce temps-là, Jésus traversait des champs de blé un jour de sabbat et ses disciples, chemin faisant, se mirent à arracher des épis. Les Pharisiens lui dirent : Regarde ! Pourquoi font-ils ce qu’il n’est pas permis de faire en un jour de sabbat ? Jésus leur répondit : N’avez-vous jamais lu ce que fit David, lorsqu’il fut dans le besoin et qu’il eut faim, lui et ses compagnons, comment il entra dans la maison de Dieu, au temps du grand prêtre Abiathar, et mangea les pains de proposition, qu’il n’est permis de manger qu’aux prêtres, et en donna aussi à ses compagnons ? Puis il leur dit : Le sabbat est fait pour l’homme, et non l’homme pour le sabbat ; en sorte que le Fils de l’homme est aussi le maître du sabbat ! Une autre fois il entra dans la synagogue, et il y avait là un homme dont la main était desséchée. On l’épiait pour voir s’il allait le guérir en un jour de sabbat, afin de pouvoir l’accuser. Jésus dit à l’homme dont la main était desséchée : Lève-toi, là, au milieu ! Puis il leur dit : Est-il permis, en un jour de sabbat, de faire du bien plutôt que du mal, de sauver la vie plutôt que de tuer ? Mais ils gardaient le silence ; alors, promenant sur eux un regard indigné, affligé par l’endurcissement de leur cœur, il dit à l’homme : Étends ta main ! Il l’étendit, et sa main fut remise en état, aussi saine que l’autre.
+
+{/fold}
+
+{fold-h2:Premier dimanche de Carême}
+
+<a class="chapter-anchor" id="dimanche-1"></a><a class="chapter-anchor" id="dimanche-1-lecture"></a><rubric>Lecture du saint Évangile selon saint Jean (1, 44–52), péricope 5</rubric>
+
+<versal>E</versal>n ce temps-là, Jésus avait résolu de partir pour la Galilée. Il rencontra Philippe et lui dit : Suis-moi ! Philippe était de Bethsaïde, la ville d’André et de Pierre. Philippe rencontra Nathanaël et lui dit : Celui dont il est question dans la Loi de Moïse et les Prophètes, nous l’avons trouvé ! C’est Jésus, le fils de Joseph, de Nazareth. Nathanaël lui répondit : De Nazareth peut-il sortir quelque chose de bon ? Philippe lui dit : Viens et vois ! Jésus vit s’approcher Nathanaël et dit de lui : Voici un authentique Israëlite, un homme sans artifice ! Nathanaël lui demanda : D’où me connais-tu ? Jésus lui répondit : Avant que Philippe t’appelât, quand tu étais sous le figuier, je t’ai vu. Nathanaël lui dit : Rabbi, tu es le Fils de Dieu, tu es le Roi d’Israël ! Jésus lui répliqua : Parce que je t’ai dit : je t’ai vu sous le figuier, tu crois ; tu verras mieux encore ! Et il lui dit : En vérité, en vérité je vous le dis, vous verrez le ciel ouvert et les anges de Dieu monter et descendre au-dessus du Fils de l’homme.
+
+{/fold}
+
+{fold-h2:Samedi de la 2e semaine de Carême}
+
+<a class="chapter-anchor" id="s2-samedi"></a><a class="chapter-anchor" id="s2-samedi-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (1, 35–44), péricope 6</rubric>
+
+<versal>E</versal>n ce temps-là, Jésus sortit pour aller dans un lieu désert, et là il se mit à prier. Simon et ses compagnons se mirent à sa recherche et, l’ayant trouvé, lui dirent : Tout le monde te cherche ! Il leur dit : Allons dans les bourgades voisines, afin que j’y prêche aussi, car c’est pour cela que je suis venu ! Et il prêchait dans les synagogues, par toute la Galilée, et chassait les démons. Un lépreux vint à lui, le suppliant et se mettant à genoux devant lui, et lui dit : Si tu veux, tu peux me guérir ! Ému de compassion, Jésus étendit la main, le toucha et lui dit : Je le veux, sois guéri ! Tandis qu’il parlait, aussitôt la lèpre le quitta et il fut guéri. Jésus le renvoya sur-le-champ, avec de sévères recommandations, et lui dit : Garde-toi de ne rien dire à personne ; mais va te montrer au prêtre et offre pour ta guérison ce que Moïse a prescrit, afin que cela leur serve de témoignage.
+
+{/fold}
+
+{fold-h2:Deuxième dimanche de Carême}
+
+<a class="chapter-anchor" id="dimanche-2"></a><a class="chapter-anchor" id="dimanche-2-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (2, 1–12), péricope 7</rubric>
+
+<versal>E</versal>n ce temps-là, Jésus revint à Capharnaüm et la nouvelle se répandit qu’il était à la maison. Aussitôt il s’y rassembla tant de monde qu’il n’y avait plus de place, même devant la porte ; et il leur annonçait la Parole. Des gens vinrent à lui, amenant un paralytique, porté par quatre hommes ; et, ne pouvant s’approcher de lui à cause de la foule, ils défirent le toit au-dessus de l’endroit où se trouvait Jésus et par l’ouverture firent descendre le grabat où gisait le paralytique. Jésus, voyant leur foi, dit au paralytique : Mon enfant, tes péchés te sont remis ! Or il y avait là, dans l’assistance, quelques scribes qui se disaient en leurs cœurs : Comment celui-ci peut-il proférer de tels blasphèmes ? Qui peut remettre les péchés, sinon Dieu seul ? Mais Jésus, pénétrant en son esprit leurs intimes pensées, leur dit aussitôt : Pourquoi de telles pensées dans vos cœurs ? Quel est le plus facile, de dire au paralytique : Tes péchés te sont remis, ou de dire : Lève-toi, prends ton grabat et marche ? Eh bien, pour que vous sachiez que le Fils de l’homme a sur terre le pouvoir de remettre les péchés, je te l’ordonne, dit-il au paralytique, lève-toi, prends ton grabat et retourne chez toi ! Aussitôt il se leva et, prenant son grabat, il sortit en présence de tous, au point que les gens furent tous saisis de stupeur et rendaient gloire à Dieu en disant : Jamais nous n’avons vu rien de pareil !
+
+{/fold}
+
+{fold-h2:Samedi de la 3e semaine de Carême}
+
+<a class="chapter-anchor" id="s3-samedi"></a><a class="chapter-anchor" id="s3-samedi-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (2, 14–17), péricope 8</rubric>
+
+<versal>E</versal>n ce temps-là, Jésus vit en passant Lévi, fils d’Alphée, assis au bureau de la douane, et lui dit : Suis-moi ! Et, se levant, il le suivit. Or, tandis qu’il était à table dans sa maison, plusieurs publicains et pécheurs prirent place avec Jésus et ses disciples, car ils étaient nombreux et l’avaient suivi. Les scribes et les Pharisiens, le voyant manger avec les publicains et les pécheurs, disaient à ses disciples : Comment se fait-il qu’il mange et boive en compagnie des publicains et des pécheurs ? Mais Jésus entendit et répliqua : Ce ne sont pas les bien-portants, mais les malades, qui ont besoin de médecin ; et ce n’est pas des justes, mais des pécheurs, que je suis venu susciter le repentir.
+
+{/fold}
+
+{fold-h2:Troisième dimanche de Carême}
+
+<a class="chapter-anchor" id="dimanche-3"></a><a class="chapter-anchor" id="dimanche-3-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (8, 34–9, 1), péricope 37</rubric>
+
+<versal>L</versal>e Seigneur dit : Si quelqu’un veut venir à ma suite, qu’il renonce à lui-même, qu’il se charge de sa croix et qu’il me suive ! Car celui qui veut sauver sa vie la perdra, mais celui qui perd sa vie à cause de moi et de l’Évangile la sauvera. Que sert à un homme de gagner le monde entier, s’il vient à perdre son âme ? Et que peut donner un homme en échange de son âme ? Car celui qui aura rougi de moi et de mes paroles en cette génération adultère et pécheresse, le Fils de l’homme, à son tour, rougira de lui, quand il viendra dans la gloire de son Père avec les anges saints ! Il leur dit encore : En vérité je vous le dis, il en est d’ici présents qui ne goûteront pas la mort avant d’avoir vu le royaume de Dieu venir avec puissance.
+
+{/fold}
+
+{fold-h2:Samedi de la 4e semaine de Carême}
+
+<a class="chapter-anchor" id="s4-samedi"></a><a class="chapter-anchor" id="s4-samedi-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (7, 31–37), péricope 31</rubric>
+
+<versal>E</versal>n ce temps-là, quittant les confins de Tyr et de Sidon, Jésus se rendit vers la mer de Galilée, en traversant le territoire de la Décapole. On lui amena un sourd qui avait de la difficulté à parler et on le pria de lui imposer la main. L’ayant pris à part, loin de la foule, Jésus lui mit ses doigts dans les oreilles et avec sa salive il lui toucha la langue ; puis, levant les yeux au ciel, il soupira et lui dit : Ephphatha, c’est-à-dire : Ouvre-toi ! Aussitôt ses oreilles s’ouvrirent et le lien de sa langue se dénoua et il parlait correctement. Jésus leur recommanda de ne le dire à personne ; mais plus il le leur recommandait, plus ils le publiaient. Au comble de l’admiration, ils disaient : Il a bien fait toutes choses : il fait entendre les sourds et parler les muets !
+
+{/fold}
+
+{fold-h2:Quatrième dimanche de Carême}
+
+<a class="chapter-anchor" id="dimanche-4"></a><a class="chapter-anchor" id="dimanche-4-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (9, 17–31), péricope 40</rubric>
+
+<versal>E</versal>n ce temps-là, un homme s’approcha de Jésus, s’agenouillant devant lui et disant : Maître, je t’ai amené mon fils, qui est possédé d’un esprit muet. En quelque lieu qu’il le saisisse, il le jette par terre, et l’enfant écume, grince des dents et se raidit ; j’ai demandé à tes disciples de l’expulser, mais ils n’en ont pas eu le pouvoir. En réponse Jésus s’exclama : Engeance incrédule, jusques à quand serai-je parmi vous ? Jusques à quand devrai-je vous supporter ? Amenez-le moi ! Et ils l’amenèrent auprès de lui. Dès que l’enfant vit Jésus, l’esprit le secoua violemment : et, tombé sur le sol, il s’y roulait en écumant. Jésus demanda au père de l’enfant : Depuis combien de temps cela lui arrive-t-il ? Il répondit : Depuis son enfance ; et souvent l’esprit l’a jeté dans le feu ou dans l’eau pour le faire périr. Mais si tu as quelque pouvoir, viens à notre aide, par compassion envers nous ! Jésus lui dit : Le pouvoir, c’est la foi ; tout est possible à celui qui croit ! Aussitôt le père de l’enfant s’écria en pleurant : Je crois, Seigneur, viens en aide à mon peu de foi ! Jésus, voyant accourir la foule, menaça l’esprit impur en lui disant : Esprit sourd et muet, je te l’ordonne, sors de cet enfant et n’y rentre plus ! Après force cris et convulsions l’esprit sortit, et l’enfant devint inerte, si bien que la plupart des gens disaient qu’il était mort. Mais Jésus, l’ayant pris par la main, le fit lever, et il se tint debout. Lorsque Jésus fut rentré à la maison, ses disciples lui demandèrent en privé : Pourquoi nous autres, n’avons-nous pu l’expulser ? Il leur répondit : Cette espèce-là ne peut sortir que par la prière et par le jeûne ! Partant de là, ils traversèrent la Galilée, et Jésus ne voulait pas qu’on le sût. Car il instruisait ses disciples et leur disait : Le Fils de l’homme va être livré aux mains des hommes et ils le feront mourir, mais une fois mort, le troisième jour il ressuscitera !
+
+{/fold}
+
+{fold-h2:Samedi de la 5e semaine de Carême}
+
+<a class="chapter-anchor" id="s5-samedi"></a><a class="chapter-anchor" id="s5-samedi-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (8, 27–31), péricope 35</rubric>
+
+<versal>E</versal>n ce temps-là, Jésus se mit en route avec ses disciples vers les villages voisins de Césarée de Philippe. Chemin faisant, il leur posa cette question : Qui dit-on que je suis ? Ils répondirent : Jean le Baptiste ; pour d’autres, Élie ; pour d’autres encore, un des prophètes ! Puis il leur demanda : Mais vous, qui dites-vous que je suis ? Alors Pierre, prenant la parole, lui dit : Tu es le Christ ! Jésus leur recommanda sévèrement de n’en parler à personne. Puis il se mit à leur enseigner que le Fils de l’homme devait beaucoup souffrir, être rejeté par les anciens, les grands prêtres et les scribes, être mis à mort et, le troisième jour, ressusciter.
+
+{/fold}
+
+{fold-h2:Cinquième dimanche de Carême}
+
+<a class="chapter-anchor" id="dimanche-5"></a><a class="chapter-anchor" id="dimanche-5-lecture"></a><rubric>Lecture du saint Évangile selon saint Marc (10, 32–45), péricope 47</rubric>
+
+<versal>E</versal>n ce temps-là, Jésus prit avec lui ses douze disciples et se mit à leur dire ce qui devait lui arriver : Voici que nous montons à Jérusalem, et le Fils de l’homme sera livré aux grands prêtres et aux scribes ; ils le condamneront à mort et le livreront aux païens ; ils vont le bafouer, cracher sur lui, le flageller et le mettre à mort, mais le troisième jour il ressuscitera. Jacques et Jean, les fils de Zébédée, s’approchèrent de Jésus et lui dirent : Maître, nous voulons que tu fasses pour nous ce que nous allons te demander ! Il leur dit : Que voulez-vous que je fasse pour vous ? – Accorde-nous, lui dirent-ils, de siéger l’un à ta droite et l’autre à ta gauche, quand tu seras dans ta gloire ! Jésus leur dit : Vous ne savez pas ce que vous demandez. Pouvez-vous boire la coupe que je dois boire, être baptisés du baptême dont je vais être baptisé ? Ils lui répondirent : Nous le pouvons ! Jésus leur dit : La coupe que je dois boire, vous la boirez, et du baptême dont je vais être baptisé vous serez vous-mêmes baptisés ; quant à siéger à ma droite et à ma gauche, il ne m’appartient pas de l’accorder : ces places sont déjà réservées ! Les dix autres, qui avaient entendu, conçurent de l’indignation à l’égard de Jacques et de Jean. Jésus les appela et leur dit : Vous savez que ceux qu’on regarde comme les chefs des nations leur commandent en maîtres et que les grands leur font sentir leur pouvoir. Il ne doit pas en être ainsi parmi vous ; au contraire, celui qui voudra devenir grand parmi vous se fera votre serviteur, et celui qui voudra être le premier d’entre vous se fera l’esclave de tous. Car le Fils de l’homme n’est pas venu pour être servi, mais pour servir et donner sa vie en rançon pour une multitude de gens.
+
+{/fold}
+
+{fold-h2:Samedi de Lazare}
+
+<a class="chapter-anchor" id="samedi-lazare"></a><a class="chapter-anchor" id="samedi-lazare-lecture"></a><rubric>Lecture du saint Évangile selon saint Jean (11, 1–45), péricope 39</rubric>
+
+<versal>E</versal>n ce temps-là, il y avait un homme malade, Lazare, de Béthanie, village de Marie et de Marthe, sa sœur. Marie était celle qui versa du parfum sur le Seigneur et lui essuya les pieds avec ses cheveux ; et Lazare, le malade, était son frère. Les deux sœurs envoyèrent dire à Jésus : Seigneur, voici qu’est malade celui que tu aimes ! À cette nouvelle, Jésus déclara : Cette maladie ne mène pas à la mort, elle doit servir à la gloire de Dieu, afin que par elle soit glorifié le Fils de Dieu ! Or Jésus avait de l’affection pour Marthe, pour sa sœur et pour Lazare. Quand il apprit que celui-ci était malade, il resta sur place deux jours encore ; après quoi il dit à ses disciples : Retournons en Judée ! Les disciples lui dirent : Rabbi, tout récemment les Juifs voulaient te lapider, et tu retournes là-bas ! Jésus leur répondit : N’y a-t-il pas douze heures dans le jour ? Celui qui marche de jour ne trébuche pas, parce qu’il voit la lumière de ce monde ; mais celui qui marche de nuit trébuche, parce que la lumière n’est pas avec lui ! Ayant dit cela, il ajouta : Notre ami Lazare repose, mais je vais aller le réveiller ! Les disciples lui dirent : Seigneur, s’il repose, il guérira ! Jésus avait parlé de sa mort, mais ils crurent qu’il parlait du repos du sommeil. Alors Jésus leur dit clairement : Lazare est mort, et je me réjouis pour vous de n’avoir pas été là, afin que vous croyiez. Mais rendons-nous auprès de lui ! Alors Thomas, appelé Didyme, dit aux autres disciples : Allons, nous aussi, mourir avec lui ! À son arrivée, Jésus trouva Lazare enseveli depuis quatre jours. Comme Béthanie n’était éloignée de Jérusalem que de quinze stades environ, beaucoup de Juifs étaient venus auprès de Marthe et de Marie pour les consoler au sujet de leur frère. Lorsque Marthe apprit que Jésus arrivait, elle partit à sa rencontre, tandis que Marie restait assise à la maison. Marthe dit à Jésus : Seigneur, si tu avais été là, mon frère ne serait pas mort. Mais, encore à présent, je sais que tout ce que tu demanderas à Dieu, il te l’accordera ! Jésus lui dit : Ton frère ressuscitera ! Je sais, répondit Marthe, qu’il ressuscitera à la résurrection, au dernier jour ! Jésus lui dit : Je suis la résurrection et la vie. Celui qui croit en moi, fût-il mort, vivra : et quiconque vit et croit en moi ne mourra point, à jamais. Crois-tu cela ? Elle lui dit : Oui, Seigneur, je crois que tu es le Christ, le Fils de Dieu qui vient en ce monde. Ayant ainsi parlé, elle s’en fut appeler sa sœur Marie et lui dit tout bas : Le Maître est là, il t’appelle ! Marie, à ces mots, se lève en hâte et s’avance vers lui. Car Jésus n’était pas encore entré dans le village, mais se trouvait à l’endroit où Marthe l’avait rencontré. Quand les Juifs qui étaient avec Marie dans la maison et la consolaient la virent se lever en hâte et sortir, ils la suivirent, se disant : Elle va au tombeau, pour y pleurer. Lorsque Marie fut arrivée à l’endroit où se trouvait Jésus et qu’elle l’aperçut, elle se jeta à ses pieds et lui dit : Seigneur, si tu avais été là, mon frère ne serait pas mort ! À la voir pleurer, ainsi que les Juifs qui l’accompagnaient, Jésus frémit en son esprit, se troubla et leur dit : Où l’avez-vous déposé ? Ils lui dirent : Seigneur, viens et vois ! Et Jésus se mit à pleurer, au point que les Juifs disaient : Voyez comme il l’aimait ! Quelques-uns d’entre eux dirent pourtant : Lui qui a ouvert les yeux de l’aveugle, ne pouvait-il pas faire aussi que cet homme ne mourût point ? Frémissant de nouveau en lui-même, Jésus s’avance vers le tombeau. Or c’était une grotte, et une pierre était placée par-devant. Jésus dit : Enlevez la pierre ! Marthe, la sœur du défunt, lui dit : Seigneur, il sent déjà ; voilà quatre jours qu’il est là ! Jésus lui répliqua : Ne t’ai-je pas dit que, si tu crois, tu verras la gloire de Dieu ? On enleva donc la pierre du lieu où gisait le défunt. Alors Jésus leva les yeux au ciel et dit : Père, je te rends grâces de m’avoir exaucé. Je savais bien que tu m’exauces toujours ; mais, si je parle, c’est pour tous ces gens qui m’entourent, afin qu’ils croient que tu m’as envoyé. Cela dit, il cria d’une voix forte : Lazare, viens ici, dehors ! Et le mort sortit, les pieds et les mains liés de bandelettes et le visage enveloppé d’un suaire. Jésus leur dit : Déliez-le et laissez-le aller ! Alors plusieurs des Juifs qui étaient venus auprès de Marie, à la vue de ce qu’avait fait Jésus, crurent en lui.
+
+{/fold}
+
+{fold-h2:Dimanche des Rameaux}
+
+<a class="chapter-anchor" id="rameaux"></a><a class="chapter-anchor" id="rameaux-orthros"></a><rubric>À l’Orthros : lecture du saint Évangile selon saint Matthieu (21, 1–17), péricope 83</rubric>
+
+<versal>E</versal>n ce temps-là, comme ils s’approchaient de Jérusalem et arrivaient à Bethphagé, vers le mont des Oliviers, Jésus envoya deux de ses disciples en leur disant : Allez au village qui est en face de vous, et vous y trouverez une ânesse attachée et son ânon avec elle ; détachez-les et amenez-les moi. Si l’on vous dit quelque chose, répondez que le Seigneur en a besoin, mais qu’il les renverra aussitôt. Or cela arriva afin que s’accomplît la parole du prophète : « Dites à la fille de Sion : Voici que ton roi s’avance vers toi plein de douceur, assis sur une ânesse et sur un ânon, le petit de celle qui porte le joug. » Les disciples allèrent donc et firent ce que Jésus leur avait commandé. Ils amenèrent l’ânesse et l’ânon, les couvrirent de leurs manteaux et Jésus s’y assit. Alors les gens, en grand nombre, étendirent sur la route leurs manteaux ; d’autres coupaient des branches aux arbres et en jonchaient le chemin. Les foules qui marchaient devant lui et celles qui le suivaient criaient : Hosanna au fils de David ! Béni soit celui qui vient au nom du Seigneur ! Hosanna au plus haut des cieux ! Lorsqu’il entra dans Jérusalem, toute la ville fut en émoi ; et l’on disait : Qui est celui-ci ? Et le peuple répondait : C’est le prophète Jésus, de Nazareth en Galilée ! Puis Jésus entra dans le Temple de Dieu et chassa tous les vendeurs et les acheteurs qui s’y trouvaient ; il renversa les tables des changeurs et les sièges des marchands de colombes et leur dit : Il est écrit : « Ma maison sera appelée maison de prière », et vous, vous en faites un repaire de voleurs ! Des aveugles et des boiteux vinrent à lui dans le Temple, et il les guérit. Les grands prêtres et les scribes, voyant les miracles qu’il faisait et les enfants qui criaient dans le Temple : Hosanna au fils de David ! s’indignèrent et dirent : Entends-tu ce qu’ils disent ? Jésus leur répondit : N’avez-vous jamais lu ceci : « La bouche des enfants, des tout petits, s’ouvre pour louer ta suprême majesté » ? Puis, les ayant laissés, il sortit de la ville pour demeurer à Béthanie.
+
+<a class="chapter-anchor" id="rameaux-liturgie"></a><rubric>À la Liturgie : lecture du saint Évangile selon saint Jean (12, 1–18), péricope 41</rubric>
+
+<versal>S</versal>ix jours avant la Pâque, Jésus vint à Béthanie où se trouvait Lazare, qu’il avait ressuscité des morts. Là, on lui offrit un repas et Marthe servait ; Lazare était avec lui parmi les convives. Marie, prenant une livre d’un parfum très pur et de grand prix, la versa sur les pieds de Jésus, qu’elle essuya avec ses cheveux ; et la maison fut remplie de la bonne odeur du parfum. Un de ses disciples, Judas l’Iscariote, fils de Simon, celui qui devait le livrer, dit alors : Que n’a-t-on vendu ce parfum trois cents deniers pour les donner aux pauvres ? Et cela, il le dit non par souci des pauvres, mais parce qu’il était voleur et que, tenant la bourse, il prenait ce qu’on y mettait. Mais Jésus lui dit : Laisse-la ; c’est pour le jour de ma sépulture qu’elle a gardé ce parfum. Les pauvres, en effet, vous les aurez toujours avec vous, mais moi, vous ne m’aurez pas toujours. Beaucoup de gens parmi les Juifs apprirent qu’il était là et vinrent non seulement pour Jésus, mais pour voir aussi Lazare qu’il avait ressuscité des morts. Les grands prêtres alors résolurent de tuer aussi Lazare, parce que beaucoup de Juifs les quittaient à cause de lui et croyaient en Jésus. Le lendemain beaucoup de gens venus pour la fête, ayant ouï dire que Jésus se rendait à Jérusalem, prirent des rameaux de palmiers et sortirent à sa rencontre en criant : Hosanna ! Béni soit celui qui vient au nom du Seigneur, le roi d’Israël ! Trouvant un ânon, Jésus s’y assit, selon qu’il est écrit : « Sois sans crainte, fille de Sion ; voici venir ton roi, assis sur le petit d’une ânesse. » Cela, ses disciples ne le comprirent pas tout d’abord ; mais, lorsque Jésus fut glorifié, ils se souvinrent que cela était écrit à son sujet et qu’on l’avait accompli à son égard. Tous ceux qui étaient avec lui, quand il avait appelé Lazare du tombeau et l’avait ressuscité des morts, en rendaient témoignage. Et c’est aussi pourquoi la foule vint à sa rencontre, à la nouvelle du miracle qu’il avait accompli.
+
+{/fold}

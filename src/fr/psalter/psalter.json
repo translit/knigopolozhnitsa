@@ -1,0 +1,13 @@
+{
+  "layout": "leaf.njk",
+  "ornament": "headpiece-l2",
+  "standalone": true,
+  "source": {
+    "translator": "Placide Deseille (probable attribution, unconfirmed)",
+    "book": "Les Psaumes (Psautier des Septante, in cathismes, with the nine odes)",
+    "edition": "unknown: scan lacks title pages (starts at p. 22)",
+    "url": "https://www.scribd.com/document/495522314/psautier",
+    "retrieved": "2026-10-25",
+    "note": "Text is an OCR of the printed scan (raw/fr/psautier/psautier.pdf). The Scribd retype (at the url above, not kept locally) served only to proofread the OCR; its readings were never copied where the print differs."
+  }
+}
